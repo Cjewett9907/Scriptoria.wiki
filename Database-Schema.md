@@ -1,6 +1,13 @@
 
 Database Schema
 
+| Users           | Type                         | Cool  |
+| ----------------|------------------------------| ------|
+| id              | non null, idxed, unique      | $1600 |
+| username        | non null, idxed, unique      |   $12 |
+| password_digest | non null, idxed, unique      |    $1 |
+
+
 
 Users
 id
