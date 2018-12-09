@@ -1,37 +1,36 @@
 
 Database Schema
 
-| Users           | Type                         | Cool  |
-| ----------------|------------------------------| ------|
-| id              | non null, idxed, unique      | $1600 |
-| username        | non null, idxed, unique      |   $12 |
-| password_digest | non null, idxed, unique      |    $1 |
+| Users           | Type                         | key        |
+| ----------------|------------------------------| -----------|
+| id              | non null, idxed, unique      | primary    |
+| username        | non null, unique             |            |
+| password_digest | non null, unique             |            | 
+| session_token   | non null, unique             |            |
+| password_digest | non null                     |            | 
 
 
 
-Users
-id
-username
-password_digest
-session_token
-timestamp
+| Books           | Type                         | key        |
+| ----------------|------------------------------| -----------|
+| id              | non null, idxed, unique      | primary    |
+| title           | non null                     |            |
+| description     | non null                     |            | 
+| read status     | non null, unique             |            |
 
-Books
-id
-title
-description
-read_status
 
-BookShelves
-book_id
-user_id
+| Bookshelves     | Type                         | key        |
+| ----------------|------------------------------| -----------|
+| book_id         | non null                     | foreign    |
+| user_id         | non null                     | foreign    |
 
-Reviews
-id
-body
-user_id
-book_id
 
+| Reviews         | Type                         | key        |
+| ----------------|------------------------------| -----------|
+| id              | non null, idxed, unique      | primary    |
+| body            | non null                     |            |
+| user_id         | non null                     | foreign    | 
+| book_id         | non null, unique             | foreign    |
 
 
 
