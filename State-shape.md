@@ -1,8 +1,8 @@
-{
-  entities: {
-    books: {
-      1: {
-        id: 1,
+`{
+ ` entities: {
+  `  books: {
+   `   1: {
+    `    id: 1,
         title: "Huckleberry finn",
         description: "... Book1"
         read status: "not read"
