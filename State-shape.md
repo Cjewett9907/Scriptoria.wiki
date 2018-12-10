@@ -1,3 +1,4 @@
+```
 {
   entities: {
     books: {
@@ -42,3 +43,4 @@
   },
   session: { currentUserId: 2 }
 }
+```
