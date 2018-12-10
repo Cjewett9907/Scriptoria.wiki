@@ -1,4 +1,16 @@
 ```
+
+Root
+
+   App
+     Header
+
+     NavBar
+     (main component goes here)
+
+     Footer
+
+
 /
 Splash page
 
