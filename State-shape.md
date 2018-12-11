@@ -25,12 +25,38 @@
       1: {
         id: 1,
         username: "bob1234",
-        bookshelf: [{book1}, {book2}],
+        password_digest: ivytfkufo6y,
+        session_token: kufk5ydtrs
       },
       2: {
         id: 2,
         username: "jane1234",
-        bookshelf: [{book3}],
+        password_digest: 75w4rd6of,
+        session_token: bjk860fs4
+      },
+      Bookshelves: {
+      1: {
+        id: 1,
+        book_id: 3
+        user_id: 1
+      },
+      2: {
+        id: 2,
+        book_id: 1
+        user_id: 2
+      },
+      Reviews: {
+      1: {
+        id: 1,
+        body: "this could write better"
+        user_id: 1
+        book_id: 2
+      },
+      1: {
+        id: 2,
+        body: "life changing"
+        user_id: 2
+        book_id: 2
       },
     }
   },
