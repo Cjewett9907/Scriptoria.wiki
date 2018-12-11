@@ -31,7 +31,7 @@
       2: {
         id: 2,
         username: "jane1234",
-        password_digest: 75w4rd6of,
+        password_digest: w754rd6of,
         session_token: bjk860fs4
       },
       Bookshelves: {
