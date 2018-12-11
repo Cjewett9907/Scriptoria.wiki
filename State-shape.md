@@ -34,7 +34,7 @@
         password_digest: w754rd6of,
         session_token: bjk860fs4
       },
-      Bookshelves: {
+    Bookshelves: {
       1: {
         id: 1,
         bookId: 3
@@ -45,21 +45,21 @@
         bookId: 1
         userId: 2
       },
-      Reviews: {
-      1: {
-        id: 1,
-        body: "this could write better"
-        userId: 1
-        bookId: 2
-      },
-      1: {
-        id: 2,
-        body: "life changing"
-        userId: 2
-        bookId: 2
-      },
-    }
-  },
+    Reviews: {
+    2: {
+      id: 1,
+      body: "this could write better"
+      userId: 1
+      bookId: 2
+    },
+    1: {
+      id: 2,
+      body: "life changing"
+      userId: 2
+      bookId: 2
+    },
+  }
+},
   ui: {
     loading: true/false
   },
