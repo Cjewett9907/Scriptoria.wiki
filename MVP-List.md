@@ -28,9 +28,11 @@
 
 
 <br><br>
-CRUD: <br><br>
-users can create accounts, review their profile details, update as necessary, and delete if wished.<br>
-bookshelves can be created by users, reviewed in their profile, updated as necessary, and elements maybe deleted from them.<br>
+**CRUD elements:** <br><br>
+**users**<br>
+ can create accounts, review their profile details, update as necessary, and delete if wished.<br>
+**bookshelves**<br>
+ can be created by users, reviewed in their profile, updated as necessary, and elements maybe deleted from them.<br>
 
 
 
