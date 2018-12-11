@@ -1,12 +1,13 @@
-Wiki Page Home
+
  
-  Welcome to the Scriptoria GoodReads App!
-  (Contains a link/placeholder for a link to the live page)
+  **Welcome to the Scriptoria GoodReads App!**<br><br>
+  (Contains a link/placeholder for a link to the live page)<br><br>
 
 
+<br>
 ???
   All links in the right sidebar should contain each wiki page and link to the correct page
-  Correctly formatted
- each wiki page is listed in bullet points
- all links route the correct page
+  Correctly formatted<br>
+ each wiki page is listed in bullet points<br>
+ all links route the correct page<br>
 ???
