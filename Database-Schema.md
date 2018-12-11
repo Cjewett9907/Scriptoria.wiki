@@ -1,37 +1,37 @@
 
 Database Schema
 
-| `Users`           | `Type`                         | `key`        |
+| `Users`           | `Type` |`Constraint`                         | `Key`        |
 | ----------------|------------------------------| -----------|
-| `id`              | `Integer non null, indexed, unique`      | `primary`    |
-| `username`        | `String non null, unique`             |            |
-| `password_digest` | `String non null, unique`             |            | 
-| `session_token`   | `String non null, unique`             |            |
+| `id`              | `Integer`|`non null, indexed, unique`      | `primary`    |
+| `username`        | `String`|` non null, unique`             |            |
+| `password_digest` | `String `|`non null, unique`             |            | 
+| `session_token`   | `String`|` non null, unique`             |            |
 
 
 
 
-| `Books`           | `Type`                         | `key`        |
+| `Books`           | `Type`|`Constraint`                         | `Key`        |
 | ----------------|------------------------------| -----------|
-| `id`              | `Integer non null, indexed, unique`      | `primary`    |
-| `title`           | `String non null`                     |            |
-| `description`     | `String non null`                     |            | 
-| `read status`     | `String non null, unique`             |            |
+| `id`              | `Integer `|`non null, indexed, unique`      | `primary`    |
+| `title`           | `String `|`non null`                     |            |
+| `description`     | `String`|` non null`                     |            | 
+| `read status`     | `String`|` non null, unique`             |            |
 
 
-| `Bookshelves`     | `Type`                         | `key`        |
+| `Bookshelves`     | `Type` |`Constraint`                        | `Key`        |
 | ----------------|------------------------------| -----------|
-| `id`         | `Integer, non null, unique`                     | `primary`    |
-| `book_id`         | `Integer, non null, indexed`                     | `foreign`    |
-| `user_id`         | `Integer, non null, indexed`                     | `foreign`    |
+| `id`         | `Integer`|` non null, unique`                     | `primary`    |
+| `book_id`         | `Integer`|` non null, indexed`                     | `foreign`    |
+| `user_id`         | `Integer`|` non null, indexed`                     | `foreign`    |
 
 
-| `Reviews`         | `Type`                         | `key`        |
+| `Reviews`         | `Type`|`Constraint`                         | `Key`        |
 | ----------------|------------------------------| -----------|
-| `id`              | `Integer non null, indexed, unique`      | `primary`    |
-| `body`            | `String non null`                     |            |
-| `user_id`         | `Integer non null, indexed`                     | `foreign`    | 
-| `book_id`         | `Integer non null, indexed`             | `foreign`    |
+| `id`              | `Integer`|` non null, indexed, unique`      | `primary`    |
+| `body`            | `String`|` non null`                     |            |
+| `user_id`         | `Integer`|` non null, indexed`                     | `foreign`    | 
+| `book_id`         | `Integer`|` non null, indexed`             | `foreign`    |
 
 
 
