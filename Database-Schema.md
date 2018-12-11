@@ -1,13 +1,13 @@
 
 Database Schema
 
-| Users           | Type                         | key        |
+| `Users`           | `Type`                         | key        |
 | ----------------|------------------------------| -----------|
-| id              | non null, idxed, unique      | primary    |
-| username        | non null, unique             |            |
-| password_digest | non null, unique             |            | 
-| session_token   | non null, unique             |            |
-| password_digest | non null                     |            | 
+| `id`              | `non null, idxed, unique`      | `primary`    |
+| `username`        | `non null, unique`             |            |
+| `password_digest` | `non null, unique`             |            | 
+| `session_token`   | `non null, unique`             |            |
+| `password_digest` | `non null`                     |            | 
 
 
 
