@@ -7,8 +7,8 @@ GET / StaticPagesController#root<br>
 API Endpoints<br><br>
 
 **users**<br><br>
-`GET /api/users/:userId` - user indexpage<br>
-`GET /api/users/:userId` - returns the user showpage<br>
+`GET /api/users/:user_id` - user indexpage<br>
+`GET /api/users/:user_id` - returns the user showpage<br>
 `POST /api/users` - sign up<br>
 
 **session**<br><br>
