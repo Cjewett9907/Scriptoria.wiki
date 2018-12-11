@@ -6,19 +6,19 @@
         id: 1,
         title: "Huckleberry finn",
         description: "... Book1"
-        read status: "not read"
+        read_status: "not read"
       },
        2: {
         id: 2,
         title: "the Illiad",
         description: "... Book2"
-        read status: "want to read"
+        read_status: "want to read"
       },
        2: {
         id: 3,
         title: "Republic",
         description: "... Book3"
-        read status: "read"
+        read_status: "read"
       },
     },
     users: {
@@ -37,26 +37,26 @@
       Bookshelves: {
       1: {
         id: 1,
-        book_id: 3
-        user_id: 1
+        bookId: 3
+        userId: 1
       },
       2: {
         id: 2,
-        book_id: 1
-        user_id: 2
+        bookId: 1
+        userId: 2
       },
       Reviews: {
       1: {
         id: 1,
         body: "this could write better"
-        user_id: 1
-        book_id: 2
+        userId: 1
+        bookId: 2
       },
       1: {
         id: 2,
         body: "life changing"
-        user_id: 2
-        book_id: 2
+        userId: 2
+        bookId: 2
       },
     }
   },
