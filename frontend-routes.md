@@ -1,10 +1,10 @@
 
-`/login - render login modal
-`/signup = render signup modal
-`/directory - view top games, search, home page
-`/users/:userId - user profiles
-`/games/:gameId - view a single game
-`/collections/:collectionId - show a user's collections
+`/login` - render login modal
+`/signup` = render signup modal
+`/directory` - view top games, search, home page
+`/users/:userId` - user profiles
+`/games/:gameId` - view a single game
+`/collections/:collectionId` - show a user's collections
 
 
 
