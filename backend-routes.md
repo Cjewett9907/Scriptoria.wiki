@@ -1,24 +1,24 @@
 
 
-**Backend Routes**
+**Backend Routes**<br><br>
 
 
-GET / StaticPagesController#root
-API Endpoints
+GET / StaticPagesController#root<br>
+API Endpoints<br><br>
 
-**users**<br>
+**users**<br><br>
 `GET /api/users/:userId` - user indexpage<br>
 `GET /api/users/:userId` - returns the user showpage<br>
 `POST /api/users` - sign up<br>
 
-**session**
+**session**<br><br>
 `POST /api/session` - log in<br>
 `DELETE /api/session` - log out<br>
 
-**books**
+**books**<br><br>
 `GET /api/books` - returns relevant books (filtered by data/params) . (Books index page)<br>
 `GET /api/books/:id` - returns specific book<br>
 
-**bookshelves**
+**bookshelves**<br><br>
 `POST /api/bookshelf/:book_id` - adds book to the bookshelf of the current user<br>
 `DELETE /api/bookshelf/:book_id` - removes book from the bookshelf of the current user<br>
