@@ -19,18 +19,18 @@ Database Schema
 | `read status`     | `non null, unique`             |            |
 
 
-| Bookshelves     | Type                         | key        |
+| `Bookshelves     | Type                         | key        |
 | ----------------|------------------------------| -----------|
-| book_id         | non null                     | foreign    |
-| user_id         | non null                     | foreign    |
+| `book_id`         | `non null`                     | `foreign`    |
+| `user_id`         | `non null`                     | `foreign`    |
 
 
-| Reviews         | Type                         | key        |
+| `Reviews         | Type                         | key        |
 | ----------------|------------------------------| -----------|
-| id              | non null, idxed, unique      | primary    |
-| body            | non null                     |            |
-| user_id         | non null                     | foreign    | 
-| book_id         | non null, unique             | foreign    |
+| `id`              | `non null, idxed, unique`      | `primary`    |
+| `body`            | `non null`                     |            |
+| `user_id`         | `non null`                     | `foreign`    | 
+| `book_id`         | `non null, unique`             | `foreign`    |
 
 
 
