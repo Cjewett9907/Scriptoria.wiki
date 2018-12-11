@@ -1,10 +1,10 @@
 
 `/login` - render login modal </br>
 `/signup` = render signup modal </br>
-`/directory` - view top games, search, home page </br>
-`/users/:userId` - user profiles </br>
-`/games/:gameId` - view a single game </br>
-`/collections/:collectionId` - show a user's collections </br>
+`/directory` - view books, search, home page </br>
+`/users/:userId` - user profile </br>
+`/games/:bookId` - view a single book </br>
+`/bookshelf/:bookshelfId` - show a user's bookshelf </br>
 
 
 
