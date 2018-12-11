@@ -22,16 +22,16 @@ Database Schema
 | `Bookshelves`     | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
 | `id`         | `Integer, non null, unique`                     | `primary`    |
-| `book_id`         | `Integer, non null`                     | `foreign`    |
-| `user_id`         | `Integer, non null`                     | `foreign`    |
+| `book_id`         | `Integer, non null, indexed`                     | `foreign`    |
+| `user_id`         | `Integer, non null, indexed`                     | `foreign`    |
 
 
 | `Reviews`         | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
 | `id`              | `Integer non null, indexed, unique`      | `primary`    |
 | `body`            | `String non null`                     |            |
-| `user_id`         | `Integer non null`                     | `foreign`    | 
-| `book_id`         | `Integer non null`             | `foreign`    |
+| `user_id`         | `Integer non null, indexed`                     | `foreign`    | 
+| `book_id`         | `Integer non null, indexed`             | `foreign`    |
 
 
 
