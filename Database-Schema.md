@@ -1,7 +1,7 @@
 
 Database Schema
 
-| `Users`           | `Type`                         | key        |
+| `Users`           | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
 | `id`              | `non null, idxed, unique`      | `primary`    |
 | `username`        | `non null, unique`             |            |
@@ -11,12 +11,12 @@ Database Schema
 
 
 
-| Books           | Type                         | key        |
+| `Books`           | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
-| id              | non null, idxed, unique      | primary    |
-| title           | non null                     |            |
-| description     | non null                     |            | 
-| read status     | non null, unique             |            |
+| `id`              | `non null, idxed, unique`      | `primary`    |
+| `title`           | `non null`                     |            |
+| `description`     | `non null`                     |            | 
+| `read status`     | `non null, unique`             |            |
 
 
 | Bookshelves     | Type                         | key        |
