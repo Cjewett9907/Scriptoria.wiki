@@ -31,7 +31,7 @@ Database Schema
 | `id`              | `Integer non null, indexed, unique`      | `primary`    |
 | `body`            | `String non null`                     |            |
 | `user_id`         | `Integer non null`                     | `foreign`    | 
-| `book_id`         | `Integer non null, unique`             | `foreign`    |
+| `book_id`         | `Integer non null`             | `foreign`    |
 
 
 
