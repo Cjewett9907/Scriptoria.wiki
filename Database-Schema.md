@@ -24,7 +24,7 @@ Database Schema
 | `id`         | `Integer`|` non null, unique`                     | `primary`    |
 | `book_id`         | `Integer`|` non null, indexed`                     | `foreign`    |
 | `user_id`         | `Integer`|` non null, indexed`                     | `foreign`    |
-<br><br>
+
 * foreign key book_id will be used to link books to bookshelves<br>
 * foreign key user_id will be used to link users to their bookshelves<br>
 
@@ -35,7 +35,7 @@ Database Schema
 | `body`            | `String`|` non null`                     |            |
 | `user_id`         | `Integer`|` non null, indexed`                     | `foreign`    | 
 | `book_id`         | `Integer`|` non null, indexed`             | `foreign`    |
-<br><br>
+
 * foreign key book_id will be used to reviews to their books<br>
 * foreign key user_id will be used to users to their reviews of books<br>
 
