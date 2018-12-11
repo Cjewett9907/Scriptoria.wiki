@@ -1,4 +1,4 @@
-```
+
 `/login - render login modal
 `/signup = render signup modal
 `/directory - view top games, search, home page
