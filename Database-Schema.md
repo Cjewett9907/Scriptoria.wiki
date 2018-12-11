@@ -3,7 +3,7 @@ Database Schema
 
 | `Users`           | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
-| `id`              | `Integer non null, idxed, unique`      | `primary`    |
+| `id`              | `Integer non null, indexed, unique`      | `primary`    |
 | `username`        | `String non null, unique`             |            |
 | `password_digest` | `String non null, unique`             |            | 
 | `session_token`   | `String non null, unique`             |            |
@@ -13,7 +13,7 @@ Database Schema
 
 | `Books`           | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
-| `id`              | `Integer non null, idxed, unique`      | `primary`    |
+| `id`              | `Integer non null, indexed, unique`      | `primary`    |
 | `title`           | `String non null`                     |            |
 | `description`     | `String non null`                     |            | 
 | `read status`     | `String non null, unique`             |            |
@@ -21,13 +21,14 @@ Database Schema
 
 | `Bookshelves`     | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
-| `book_id`         | `Integer non null`                     | `foreign`    |
-| `user_id`         | `Integer non null`                     | `foreign`    |
+| `id`         | `Integer, non null, unique`                     | `primary`    |
+| `book_id`         | `Integer, non null`                     | `foreign`    |
+| `user_id`         | `Integer, non null`                     | `foreign`    |
 
 
 | `Reviews`         | `Type`                         | `key`        |
 | ----------------|------------------------------| -----------|
-| `id`              | `Integer non null, idxed, unique`      | `primary`    |
+| `id`              | `Integer non null, indexed, unique`      | `primary`    |
 | `body`            | `String non null`                     |            |
 | `user_id`         | `Integer non null`                     | `foreign`    | 
 | `book_id`         | `Integer non null, unique`             | `foreign`    |
