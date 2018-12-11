@@ -15,7 +15,7 @@ Database Schema
 | ----------------|---------|---------------------| -----------|
 | `id`              | `Integer `|`non null, indexed, unique`      | `primary`    |
 | `title`           | `String `|`non null`                     |            |
-| `description`     | `String`|` non null`                     |            | 
+| `description`     | `Text`|` non null`                     |            | 
 | `read status`     | `String`|` non null, unique`             |            |
 
 
