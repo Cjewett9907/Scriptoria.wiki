@@ -3,6 +3,13 @@
   **Welcome to the Scriptoria GoodReads App!**<br><br>
   (Contains a link/placeholder for a link to the live page)<br><br>
 
+* MVP List<br>
+* Database Schema<br>
+* Backend Routes<br>
+* Frontend Routes<br>
+
+
+
 
 <br>
 ???
