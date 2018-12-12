@@ -24,15 +24,11 @@
     users: {
       1: {
         id: 1,
-        username: "bob1234",
-        password_digest: ivytfkufo6y,
-        session_token: kufk5ydtrs
+        username: "bob1234"
       },
       2: {
         id: 2,
-        username: "jane1234",
-        password_digest: w754rd6of,
-        session_token: bjk860fs4
+        username: "jane1234"
       },
     Bookshelves: {
       1: {
