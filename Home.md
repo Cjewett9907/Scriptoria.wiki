@@ -7,6 +7,12 @@
 * Database Schema<br>
 * Backend Routes<br>
 * Frontend Routes<br>
+* State Shape<br>
+* Production READ ME<br>
+
+
+
+
 
 
 
