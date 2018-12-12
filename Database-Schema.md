@@ -16,7 +16,8 @@ Database Schema
 | `id`              | `Integer `|`non null, indexed, unique`      | `primary`    |
 | `title`           | `String `|`non null`                     |            |
 | `description`     | `Text`|` non null`                     |            | 
-| `read status`     | `String`|` non null, unique`             |            |
+| `read_status`     | `String`|` non null, unique`             |            |
+| `image_url`     | `Text`|` non null`                     |            | 
 
 
 | `Bookshelves`     | `Type` |`Constraint`                        | `Key`        |
