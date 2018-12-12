@@ -40,20 +40,4 @@ Database Schema
 * foreign key book_id will be used to reviews to their books<br>
 * foreign key user_id will be used to users to their reviews of books<br>
 
-  Contains correct datatypes
 
-  Contains appropriate constraints/details
-
- primary key
- not null
- unique
- indexed
- foreign key
-  Contains bullet points after the table that state which foreign keys will reference to which table, or references to the associations which will be made
-
-  Correctly formatted
-
- schema is written in a table format
- the table's name are back_ticked
- the table header column names are bolded
- columns names are lowercased and snaked_cased and back_ticked
