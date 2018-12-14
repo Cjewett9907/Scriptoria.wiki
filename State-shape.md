@@ -6,19 +6,19 @@
         id: 1,
         title: "Huckleberry finn",
         description: "... Book1"
-        read_status: "not read"
+        readStatus: "not read"
       },
        2: {
         id: 2,
         title: "the Illiad",
         description: "... Book2"
-        read_status: "want to read"
+        readStatus: "want to read"
       },
        2: {
         id: 3,
         title: "Republic",
         description: "... Book3"
-        read_status: "read"
+        readStatus: "read"
       },
     },
     users: {
