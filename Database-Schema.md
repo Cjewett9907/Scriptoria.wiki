@@ -23,7 +23,7 @@ Database Schema
 | `Bookshelves`     | `Type` |`Constraint`                        | `Key`        |
 | ----------------|---------|---------------------| -----------|
 | `id`         | `Integer`|` non null, unique`                     | `primary`    |
-| `book_id`         | `Integer`|` non null, indexed`                     | `foreign`    |
+| `book_id`         | `Integer`|` non null, indexed`,[:title, :artist_id], unique: true                     | `foreign`    |
 | `user_id`         | `Integer`|` non null, indexed`                     | `foreign`    |
 
 * foreign key book_id will be used to link books to bookshelves<br>
