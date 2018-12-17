@@ -30,7 +30,7 @@
         id: 2,
         username: "jane1234"
       },
-    Bookshelves: {
+    Collections: {
       1: {
         id: 1,
         bookId: 3
