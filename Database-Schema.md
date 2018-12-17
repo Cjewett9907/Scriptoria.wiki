@@ -20,14 +20,14 @@ Database Schema
 | `image_url`     | `Text`|` non null`                     |            | 
 
 
-| `Bookshelves`     | `Type` |`Constraint`                        | `Key`        |
+| `Collections`     | `Type` |`Constraint`                        | `Key`        |
 | ----------------|---------|---------------------| -----------|
 | `id`         | `Integer`|` non null, unique`                     | `primary`    |
 | `book_id`         | `Integer`|` non null, indexed,[:user_id, :book_id] unique: true`                     | `foreign`    |
 | `user_id`         | `Integer`|` non null, indexed`                     | `foreign`    |
 
-* foreign key book_id will be used to link books to bookshelves<br>
-* foreign key user_id will be used to link users to their bookshelves<br>
+* foreign key book_id will be used to link books to collections<br>
+* foreign key user_id will be used to link users to their collections<br>
 
 
 | `Reviews`         | `Type`|`Constraint`                         | `Key`        |
