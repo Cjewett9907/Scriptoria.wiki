@@ -10,7 +10,7 @@
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-5. **Bookshelves (2 days)**
+5. **Collections (2 days)**
 * Users can add Books based on search and custom categories
 * Adequate styling
 * Smooth, bug-free navigation
